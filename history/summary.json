@@ -4,7 +4,7 @@
     "url": "$DS1_HOSTNAME",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "dedicated-server",
-    "status": "up",
+    "status": "down",
     "uptime": "99.40%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "87.33%",
@@ -12,7 +12,7 @@
     "uptimeYear": "99.40%",
     "time": 122,
     "timeDay": 116,
-    "timeWeek": 134,
+    "timeWeek": 130,
     "timeMonth": 125,
     "timeYear": 122,
     "dailyMinutesDown": {
@@ -20,7 +20,8 @@
       "2026-10-22": 781,
       "2026-10-21": 15,
       "2026-12-08": 1239,
-      "2026-12-07": 38
+      "2026-12-07": 38,
+      "2026-12-11": 0
     }
   }
 ]
